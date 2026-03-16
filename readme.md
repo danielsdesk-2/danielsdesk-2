@@ -26,9 +26,3 @@ Full Stack Developer • Automation • Cloud Infrastructure
 ✔ Cloud infrastructure  
 ✔ High-performance web apps  
 
----
-
-### 📫 Contact
-
-- Email: upwork@danielsdesk.com
-- GitHub: https://github.com/danielsdesk-2
